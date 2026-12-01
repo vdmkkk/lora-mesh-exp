@@ -1,0 +1,6 @@
+protocol,baseline,churn,partition
+AODV,4.956,5.301,5.366
+EpidemicGossip,1.616,1.251,1.459
+Ideal,3.889,4.222,4.279
+ManagedFlood,2.264,2.038,2.257
+OLSR,3.595,2.298,3.654

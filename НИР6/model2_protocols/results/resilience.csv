@@ -1,0 +1,11 @@
+protocol,scenario,pdr,baseline_pdr,retention
+AODV,churn,0.238,0.239,0.997
+EpidemicGossip,churn,0.462,0.748,0.618
+Ideal,churn,0.428,0.594,0.721
+ManagedFlood,churn,0.497,0.808,0.615
+OLSR,churn,0.156,0.185,0.847
+AODV,partition,0.204,0.239,0.852
+EpidemicGossip,partition,0.517,0.748,0.691
+Ideal,partition,0.476,0.594,0.801
+ManagedFlood,partition,0.598,0.808,0.739
+OLSR,partition,0.182,0.185,0.985

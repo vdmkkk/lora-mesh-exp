@@ -1,0 +1,172 @@
+{
+  "generated": "2026-11-18T15:58:11.011375+00:00",
+  "inputs": [
+    {
+      "period": "dump_2026-06-21",
+      "packets": 2300889,
+      "routes": 3702,
+      "relay_events": 7673,
+      "start": 1781292068.637,
+      "end": 1782061151.451,
+      "imported": {
+        "source": "node_packet_caches_2026-06-21.zip",
+        "period": "dump_2026-06-21",
+        "rows_read": 11280838,
+        "moscow_rows": 2505031,
+        "tables": {
+          "packets": 2505031,
+          "positions": 878293,
+          "nodeinfo": 776152,
+          "traceroutes": 110383,
+          "neighbours": 19303
+        },
+        "imported": "2026-10-21T13:33:58.106983+00:00",
+        "seconds": 1273
+      }
+    },
+    {
+      "period": "dump_2026-07-27",
+      "packets": 2547898,
+      "routes": 3407,
+      "relay_events": 7249,
+      "start": 1784057573.506,
+      "end": 1785099469.598,
+      "imported": {
+        "source": "node_packet_caches_2026-07-27.zip",
+        "period": "dump_2026-07-27",
+        "rows_read": 11811146,
+        "moscow_rows": 2828138,
+        "tables": {
+          "packets": 2828138,
+          "positions": 934297,
+          "nodeinfo": 852598,
+          "traceroutes": 90414,
+          "neighbours": 22424
+        },
+        "imported": "2026-10-21T13:34:37.177034+00:00",
+        "seconds": 1312
+      }
+    },
+    {
+      "period": "dump_2026-08-28",
+      "packets": 2055891,
+      "routes": 3251,
+      "relay_events": 6855,
+      "start": 1786820447.753,
+      "end": 1787905777.999,
+      "imported": {
+        "source": "node_packet_caches_2026-08-28.zip",
+        "period": "dump_2026-08-28",
+        "rows_read": 12417473,
+        "moscow_rows": 2277566,
+        "tables": {
+          "packets": 2277566,
+          "positions": 741400,
+          "nodeinfo": 655332,
+          "traceroutes": 85369,
+          "neighbours": 24011
+        },
+        "imported": "2026-10-21T13:34:38.325144+00:00",
+        "seconds": 1313
+      }
+    },
+    {
+      "period": "dump_2026-09-21",
+      "packets": 1981364,
+      "routes": 2796,
+      "relay_events": 4918,
+      "start": 1789065018.94,
+      "end": 1789976449.774,
+      "imported": {
+        "source": "node_packet_caches_2026-09-21.zip",
+        "period": "dump_2026-09-21",
+        "rows_read": 11938148,
+        "moscow_rows": 2155619,
+        "tables": {
+          "packets": 2155619,
+          "positions": 644205,
+          "nodeinfo": 745727,
+          "traceroutes": 49260,
+          "neighbours": 22393
+        },
+        "imported": "2026-10-21T13:32:59.519385+00:00",
+        "seconds": 1214
+      }
+    },
+    {
+      "period": "dump_2026-10-16",
+      "packets": 1239560,
+      "routes": 2107,
+      "relay_events": 4211,
+      "start": 1791463960.955,
+      "end": 1792144628.368,
+      "imported": {
+        "source": "node_packet_caches_2026-10-16.zip",
+        "period": "dump_2026-10-16",
+        "rows_read": 9044455,
+        "moscow_rows": 1412504,
+        "tables": {
+          "packets": 1412504,
+          "positions": 444795,
+          "nodeinfo": 422122,
+          "traceroutes": 30375,
+          "neighbours": 18884
+        },
+        "imported": "2026-10-21T13:27:38.140629+00:00",
+        "seconds": 892
+      }
+    },
+    {
+      "period": "collector",
+      "packets": 3950009,
+      "routes": 8732,
+      "relay_events": 15898,
+      "start": 1792186216.736,
+      "end": 1795016794.436,
+      "imported": {
+        "source": "mqtt",
+        "period": "collector",
+        "rows_read": 4582200,
+        "moscow_rows": 4582200,
+        "tables": {
+          "packets": 4582200,
+          "positions": 1489213,
+          "nodeinfo": 1194693,
+          "traceroutes": 97596,
+          "neighbours": 63428
+        },
+        "imported": "2026-11-18T15:49:07.194734+00:00",
+        "seconds": 126,
+        "until": "2026-11-18T15:46:39+00:00"
+      }
+    }
+  ],
+  "packets": 14075611,
+  "routes": 23995,
+  "participants": 3368,
+  "relay_events": 46804,
+  "top_nodes": 337,
+  "top_relay_events": 38002,
+  "top10_share": 0.8119391504999572,
+  "gini": 0.8801068198487207,
+  "graph_nodes": 5278,
+  "graph_edges": 29005,
+  "lcc_after_10": {
+    "removed_share": 0.1,
+    "targeted": 0.7231906025009474,
+    "random_mean": 0.8589693065555137,
+    "random_p05": 0.8454907161803714,
+    "random_p95": 0.8676013641530883
+  },
+  "mqtt_top10_share": 0.833893224491391,
+  "v4_offset": 16.454483032226562,
+  "v4_offset_ci": [
+    15.504051208496094,
+    18.901649475097656
+  ],
+  "v4_gateways": 197,
+  "other_gateways": 269,
+  "noise_distance_rho": -0.09737108436683149,
+  "noise_distance_p": 0.16695826907669153,
+  "noise_distance_gateways": 203
+}

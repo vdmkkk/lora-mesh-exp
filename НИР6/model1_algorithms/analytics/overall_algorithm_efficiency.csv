@@ -1,0 +1,7 @@
+algorithm,time_ms,nodes_visited,edges_relaxed,path_cost,path_hops,success_rate
+BFS (unweighted),0.048,97.797,502.15,268.372,10.392,1.0
+Bidirectional Dijkstra,0.116,34.514,294.919,245.947,11.353,1.0
+A*,0.209,66.117,500.925,245.947,11.367,1.0
+Dijkstra,0.209,66.378,501.875,245.947,11.367,1.0
+Bellman-Ford,1.912,126.833,10622.094,245.947,11.356,1.0
+Floyd-Warshall,275.397,127.833,3408980.167,245.947,11.367,1.0

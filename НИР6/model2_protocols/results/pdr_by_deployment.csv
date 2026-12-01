@@ -1,0 +1,6 @@
+protocol,clustered,corridor,grid,uniform
+AODV,0.342,0.416,0.199,0.239
+EpidemicGossip,0.905,0.762,0.514,0.748
+Ideal,0.85,0.682,0.579,0.594
+ManagedFlood,0.918,0.789,0.688,0.808
+OLSR,0.235,0.301,0.159,0.185
