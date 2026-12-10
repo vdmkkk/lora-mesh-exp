@@ -2,7 +2,6 @@ LATEX ?= tectonic
 ARTICLE_FIGURES := НИР7/results/habr/20261118
 ARTICLE_IMAGES := $(addprefix $(ARTICLE_FIGURES)/, \
 	figures/map.png \
-	figures/pathloss_formula.png \
 	pooled/fig_backbone.png \
 	pooled/fig_noise.png \
 	report/fig_synthetic.png)
